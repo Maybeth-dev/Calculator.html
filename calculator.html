@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.3-dist/css/bootstrap.css">
+</head>
+<body>
+    <div class="col-sm-5 col-7 border border-dark p-1 rounded">
+        <div class="bg-dark">
+            <div class="bg-dark text-white">
+                <input id="userInput" class="form-control text-white bg-dark bg-gradient bg-opaque-25" type="text" readonly>
+            </div>
+            <div id="answer" class="text-white text-end p-2"></div>
+        </div>
+    </div>
+    <div class="p-2">
+        <button onclick="addValue(1)" class="btn btn-outline-primary p-3">1</button>
+        <button onclick="addValue(2)" class="btn btn-outline-primary p-3">2</button>
+        <button onclick="addValue(3)" class="btn btn-outline-primary p-3">3</button>
+        <button onclick="addValue(4)" class="btn btn-outline-primary p-3">4</button>
+        <button onclick="addValue('+')" class="btn btn-outline-primary p-3">+</button>
+        <button onclick="addValue('*')" class="btn btn-outline-primary p-3">*</button>
+    </div>
+    <div class="p-2">
+        <button onclick="addValue(5)" class="btn btn-outline-primary p-3">5</button>
+        <button onclick="addValue(6)" class="btn btn-outline-primary p-3">6</button>
+        <button onclick="addValue(7)" class="btn btn-outline-primary p-3">7</button>
+        <button onclick="addValue(8)" class="btn btn-outline-primary p-3">8</button>
+        <button onclick="addValue('-')" class="btn btn-outline-primary p-3">-</button>
+        <button onclick="evaluateResult()" class="btn btn-outline-primary p-3">=</button>
+    </div>
+    <div class="p-2">
+        <button onclick="addValue(9)" class="btn btn-outline-primary p-3">9</button>
+        <button onclick="addValue(0)" class="btn btn-outline-primary p-3">0</button>
+        <button onclick="addValue('.')" class="btn btn-outline-primary p-3">.</button>
+        <button onclick="clearScreen()" class="btn btn-outline-primary p-3">C</button>
+        <button onclick="addValue('/')" class="btn btn-outline-primary p-3">/</button>
+    </div>
+    <script src="./calculator.js"></script>
+</body>
+</html>
